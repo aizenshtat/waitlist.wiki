@@ -10,6 +10,7 @@ My first prompt was:
 ```Please generate flask code and html template with jinja for the wait-list app with the Ability to add entries to a wait-list, Ability to view the entries on a wait-list, Ability to proceed with next entry in the wait list.```
 
 ChatGPT generated multiple webpages for each individual action, which I didn't like, so I proceeded with `please make all three features on one page` (I'm really trying to be polite with it - just in case). Then I copied and pasted the generated code one to one without any alterations and saved it in the first commit, which you can check in the repository. It worked straight away!
+
 ![image](https://user-images.githubusercontent.com/34265366/208306645-7e5ca933-94ff-4da8-aba8-5ff282b45dcf.png)
 
 # My second commit
@@ -21,6 +22,7 @@ ChatGPT expanded the previous python code from 19 to 36 and html from 22 to 36 l
 I figured that asking it to `continue from where you left off` usually does the trick. After writing it, chatGPT just proceeded to write the code right from the line it stopped in the previous message.
 
 I blindly copy-pasted the code and OH MY, it actually worked again! Now my app looked like this with five new features, all fully functional! 
+
 ![image](https://user-images.githubusercontent.com/34265366/208306990-baa4fdf3-f074-4f4e-800f-ab1e7e4959d3.png)
 
 I guess I needed to be more precise about the rank, as it wasn't updating when changes were applied, so I clarified that `rank of each entry should be a place in the waitlist and should update whenever changes to its place are made`. Even though my explanation was somewhat cumbersome, chatGPT figured out the previous misunderstanding and added six more lines of code. Now it worked exactly as I expected.

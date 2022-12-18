@@ -62,11 +62,11 @@ Now the app.py has expanded from 36 to to 64 lines and one more page "manage.htm
 KeyError: 'name'```
 
 I had to clarify with chatGPT why the error happens. It suggested that:
-```The KeyError: 'name' error occurs when the server is expecting a form field with the name "name" but it is not present in the request. This can happen if the form field is not included in the HTML form, or if the field's name is misspelled.
+`The KeyError: 'name' error occurs when the server is expecting a form field with the name "name" but it is not present in the request. This can happen if the form field is not included in the HTML form, or if the field's name is misspelled.
 
 In this case, the error is likely occurring when the user clicks the "Delete" button on the wait-list management page. This button is supposed to submit a form with a field called "name" that contains the name of the wait-list to delete. However, it looks like the form field is not being included in the HTML form, or it is being included but with the wrong name.
 
-To fix this error, you will need to add a form field with the name "name" to the "Delete" form in the manage.html template```
+To fix this error, you will need to add a form field with the name "name" to the "Delete" form in the manage.html template`
 
 This was the first time I had to think how to correct the error, so I hade to fix variable name from `old_name` to `name` in both manage.html and app.py. A person with absolute zero knowledge of programming would probably be stuck here.
 

@@ -70,5 +70,18 @@ After fixing the error, the end result looked like this:
 ![image](https://user-images.githubusercontent.com/34265366/208314914-e4ebade3-e0b4-4d51-99fb-44e0ffc9bbe2.png)
 ![image](https://user-images.githubusercontent.com/34265366/208314900-21bffb00-4d28-4976-b589-b75b4e4b5e3b.png)
 
+# Adding persistent storage
+
+Next up I wanted place the data outside the code without overcomplicating things. I decided to put it into SQLite. It generated a lot of SQL code, which caused error after error. After many unsuccessful tries, I figured out that I should better use ORM like SQLAlchemy:
+
+>Please write complete code for each file with file names to store the wait lists and wait list entries data in the SQLite using the SQLAlchemy ORM to connect to SQLite.
+
+This step was very painful and almost impossible without chatGPT with my level of expertise, even though it didn't change anything in the app's functionality.  
+
+# Add detailed view
+
+Most users wouldn't need to see the whole wait-list, especially when it's large. They would probably prefer to only track their own place in the queue. For this they would need a detailed view of their own wait-list entry:
+
+
 
 

@@ -80,7 +80,10 @@ This step was very painful and almost impossible without chatGPT with my level o
 
 # Add detailed view
 
-Most users wouldn't need to see the whole wait-list, especially when it's large. They would probably prefer to only track their own place in the queue. For this they would need a detailed view of their own wait-list entry:
+Most users wouldn't need to see the whole wait-list, especially when it's large. They would probably prefer to only track their own place in the queue. For this they would need a detailed view of their own wait-list entry. I asked chatGPT to create it  and with some minor tweaking got a new page with details.
+
+![image](https://user-images.githubusercontent.com/34265366/208416014-71e33131-8451-4c0d-a74c-8564ccec0c63.png)
+
 
 
 

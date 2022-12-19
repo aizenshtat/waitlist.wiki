@@ -85,6 +85,11 @@ Most users wouldn't need to see the whole wait-list, especially when it's large.
 ![image](https://user-images.githubusercontent.com/34265366/208416014-71e33131-8451-4c0d-a74c-8564ccec0c63.png)
 
 
+# Add QR to enter the queue
+
+Most user would probably not like to register to enter the wait-list. I provided alternative way via QR code. Any user can scan the code, which will add him into wait-list and open the corresponding page in browser. It was not at all easy to get chatGPT to produce the required code and took a lot of trial and error. However, without it I would most probably not come up with the right solution at all
+
+![image](https://user-images.githubusercontent.com/34265366/208464289-2c5abdc7-ca55-4abf-b634-c428dbe9704a.png)
 
 
 
